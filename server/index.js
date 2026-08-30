@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import helmet from 'helmet';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -21,6 +22,16 @@ const app = express();
 const PORT = process.env.PORT || 3001;
 
 // ─── Middleware ───────────────────────────────────────────────────────────────
+// Deployed behind Vercel rewrites, so the client IP arrives via X-Forwarded-For.
+app.set('trust proxy', 1);
+
+app.use(helmet({
+  // Serves a JSON API plus uploaded brand and portfolio images to a client on
+  // another origin; a same-origin resource policy would block those images.
+  contentSecurityPolicy: false,
+  crossOriginResourcePolicy: { policy: 'cross-origin' },
+}));
+
 app.use(cors({
   origin: [
     'http://localhost:5173',
