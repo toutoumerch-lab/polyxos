@@ -1,13 +1,11 @@
 # Polyxos
 
-> An animated, full-stack agency or personal branding website with a 3D logo, starfield background, admin CMS, and Cloudinary-powered media management — deployed on Vercel.
+> An animated, full-stack agency or personal branding website with a 3D logo, starfield background, admin CMS, and Cloudinary-powered media management.
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://www.typescriptlang.org)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://reactjs.org)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)](https://vitejs.dev)
-[![Vercel](https://img.shields.io/badge/Deployed-Vercel-black?logo=vercel)](https://polyxos-two.vercel.app)
 
-**Live Demo:** [polyxos-two.vercel.app](https://polyxos-two.vercel.app)
 
 ---
 
@@ -27,7 +25,7 @@ Polyxos is a visually immersive website featuring a 3D animated logo, animated s
 - **Google Analytics 4** — GA4 integration for visitor analytics
 - **Authentication** — Secure admin login with local fallback
 - **PostgreSQL Backend** — Express API backed by a PostgreSQL database
-- **Vercel Deployment** — Configured for seamless Vercel deployments
+- **Vercel-ready** — `vercel.json` included for deployment
 
 ---
 
